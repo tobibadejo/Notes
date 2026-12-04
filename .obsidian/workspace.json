@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Discipleship III.md",
+                "file": "ARCH BTW.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Discipleship III"
+              "title": "ARCH BTW"
             }
           }
         ],
@@ -255,10 +255,10 @@
   },
   "active": "d0787768fa6611e0",
   "lastOpenFiles": [
-    "home_monitoring_isr_flowcharts-v2.png",
-    "Discipleship III.md",
-    "EIE 524 CRYPTOGRAPHY.md",
     "CEN 511.md",
+    "Discipleship III.md",
+    "home_monitoring_isr_flowcharts-v2.png",
+    "EIE 524 CRYPTOGRAPHY.md",
     "Pasted image 20261004191944.png",
     "smart_camera_block_diagram_graphic.png",
     "Pasted image 20261004164227.png",

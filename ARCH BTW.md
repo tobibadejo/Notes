@@ -1,5 +1,9 @@
 Caelestia shell (hyprland plus quickshell)
 
+==Restarting shell
+
+caelestia shell -k && caelestia shell -d
+
 ==**important configs**==
 
 Keybinds: ~/.config/hypr/hyprland/keybinds.conf
