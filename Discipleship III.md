@@ -372,3 +372,5 @@ vi. Teach by example (Romans 2:2)
 **Activity: Induction into group fellowships**
 
 _Fellowship leaders to be present_
+
+Done
