@@ -22,6 +22,7 @@ sudo nmcli device wifi connect CSIS_EIE_WIFI pasword 12345678 (not sure thoo)
 
 Caelestia https://github.com/caelestia-dots/caelestia
 SDDM themes: https://github.com/Keyitdev/sddm-astronaut-theme/tree/master
+New SDDM themes https://github.com/Darkkal44/qylock
 
 ==Updating
 
