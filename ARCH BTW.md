@@ -1,5 +1,9 @@
 Caelestia shell (hyprland plus quickshell)
 
+==Booting into windows directly from arch==
+
+sudo efibootmgr -n 0000 && reboot
+
 ==Restarting shell
 
 caelestia shell -k && caelestia shell -d
